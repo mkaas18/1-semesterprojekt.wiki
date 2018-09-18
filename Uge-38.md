@@ -19,20 +19,25 @@ Tilstede: Alle
 3. Vi gennemgik The Belbin Team Circle
 
 4. Vi går videre til at gøre samarbejdsaftalen klar
+-Samarbejdsaftale er færdig
 
 
 Tirsdag - Vejledermøde
-
 Sted: Ø30-508-2
 Tidspunkt: 12:30
 Forberedelse: Møde fra 10-12
 Dagsorden:
+1. E-aktivitet 3
+2. Samarbejdsaftale
+3. vejlederaftale.
 Tilstede: 
-Referat:
+Referat: 
+
+
 Fredag - Projektarbejde
-Sted:
-Tidspunkt:
-Forberedelse:
-Dagsorden:
-Tilstede:
-Referat:
+Sted: 
+Tidspunkt: 
+Forberedelse: 
+Dagsorden: 
+Tilstede: 
+Referat: 
