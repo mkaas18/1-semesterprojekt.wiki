@@ -9,6 +9,7 @@ Dagsorden:
 Tilstede:
 
 Referat:
+
 ## Tirsdag - Vejledermøde
 Sted: Ø27-507-2
 
@@ -27,6 +28,20 @@ Samarbejdsaftale og vejlederaftale skal præsenteres og godkendes
 Arbejde med projektgrundlaget
 
 Næste møde
+
+Referat:
+- "Where are we now"
+Gruppen snakkede om hvor i forløbet vi var, i forhold til projektrammeplan
+
+- Opfølgning på E-tivitet 4
+Enheden diskuterede vores udbytte af online kurset.
+
+- Gennemgang af Samarbejdsaftale & Vejlederaftale
+Der blev gennemgået samtaler med vejleder, givet feedback, samt diskuteret.
+
+- Næste møde
+Gruppen snakkede om målene for næste møde
+Bla. læs projektoplæg del 2.
 
 Fredag - Projektarbejde Sted: Tidspunkt: Forberedelse: 
 Dagsorden: 
