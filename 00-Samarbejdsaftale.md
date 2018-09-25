@@ -40,6 +40,7 @@ opdele arbejdet i planlægning, udførelse og kontrollering
 * Efterårsferien (uge 42) er til ferie, eller egne hængepartier.
 * Weekendarbejde er op til den enkelte, så længe at han har lavet det han skal lave til den aftalte dato.
 * Rapportens forventes at ligge til et 7 til 10-tal.
+
 **Aftaler**
 * Efter rapportskrivningen er færdig, mødes vi alle, og går hele rapporten og koden igennem. Målet med dette er, at sørge for at alle er med på hvad der foregår, både i kode og rapport
 * Ghoster man gruppen mere end en time, til et møde, trigger det en dummebøde i form af bajer til gruppen (sodavand til Qadar)
