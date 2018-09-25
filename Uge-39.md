@@ -42,6 +42,8 @@ Der blev gennemgået samtaler med vejleder, givet feedback, samt diskuteret.
 - Næste møde
 Gruppen snakkede om målene for næste møde
 Bla. læs projektoplæg del 2.
+Referent - Magnus, hvis Magnus ikke er der, Peder.
+Ordstyrer - Karl
 
 Fredag - Projektarbejde Sted: Tidspunkt: Forberedelse: 
 Dagsorden: 
