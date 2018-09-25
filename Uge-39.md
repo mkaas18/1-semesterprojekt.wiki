@@ -18,11 +18,15 @@ Forberedelse: E-tivitet 4
 
 Dagsorden:
 
+"Where are we now"
+
 Opfølgning på E-tivitet 4
 
 Samarbejdsaftale og vejlederaftale skal præsenteres og godkendes
 
 Arbejde med projektgrundlaget
+
+Næste møde
 
 Fredag - Projektarbejde Sted: Tidspunkt: Forberedelse: 
 Dagsorden: 
