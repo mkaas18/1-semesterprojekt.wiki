@@ -45,7 +45,14 @@ Bla. læs projektoplæg del 2.
 Referent - Magnus, hvis Magnus ikke er der, Peder.
 Ordstyrer - Karl
 
-Fredag - Projektarbejde Sted: Tidspunkt: Forberedelse: 
-Dagsorden: 
+## Tirsdag - Vejledermøde
+
+Sted: Ø27-507-2
+
+Tidspunkt: 12:30
+
+Forberedelse: E-aktivitet 4 og E-aktivitet 5.
+
+Dagsorden: E-aktivitet 4 og evt. kort E-aktivitet 5.
 Tilstede: 
-Referat:
+Referat: Magnus
