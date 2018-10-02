@@ -41,7 +41,7 @@
 
 
 ## Dagsorden: 
-* "Where are we now"
+* "Where are we now?"
 * Ideer til projekt
 * Hvad skal der ske til næste gang 
 * Hvordan skal vi lave vores poster til poster sessionen?
