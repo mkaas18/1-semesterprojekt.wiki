@@ -1,5 +1,5 @@
-## Mandag - Projektarbejde
-# Referat:
+# Mandag - Projektarbejde
+## Referat:
 * Brainstorm om idéer
 1. Never E-lone
 2. Prison Break
@@ -15,11 +15,11 @@
 3. Mulighed for en form for speedrun
 
 
-## Tirsdag - Vejledermøde
-# Sted: Ø31-508-3
-# Tidspunkt: 12:30
-# Forberedelse: E-aktivitet 4 og E-aktivitet 5.
-# Referat:
+# Tirsdag - Vejledermøde
+## Sted: Ø31-508-3
+## Tidspunkt: 12:30
+## Forberedelse: E-aktivitet 4 og E-aktivitet 5.
+## Referat:
 * Til at starte med snakker vi om opgave 6, 7 og 8
 1. Vi er ikke helt sikre om hvad metoder er, og hvordan vi skal benytte det
 2. Vi har oprettet en Kanban board på GitHub, som vi agter at bruge igennem hele processen
