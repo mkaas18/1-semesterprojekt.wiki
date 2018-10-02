@@ -62,8 +62,9 @@
 3. Hvordan man udforsker World of Zuul.
 * Vi snakker om projektet
 1. Vores kort bliver forklaret, og idéen bag det
-2. Peder nævner at vi kan bruge et rigtigt fængsel/evt. idéer fra den rigtige verdens fængsler for at få spillet til at virke som "dagligdag" i fængslet
+2. Peder nævner at vi kan bruge et rigtigt fængsel/evt. en historie, eller flere historier, fra den rigtige verden for at give spillet en læringsfunktion
 3. Udforske applikationer ang. læring
+4. Idé: Unge folkeskole elever mangler kendskab til fængselsmiljøet
 * Næste gang
 1. Vi skal have vores problemformulering færdig ASAP!
 2. Midtvejsevaluering skal klares
