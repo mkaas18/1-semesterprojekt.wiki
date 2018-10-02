@@ -37,7 +37,7 @@
 
 * Der bliver diskuteret problemformulering
 1. Hvordan kan man udvikle en java applikation, som udspiller et prison break?
-
+2. Hvordan kan man udvikle en java applikation, som simulerer et prison break?
 
 
 ## Dagsorden: 
