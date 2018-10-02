@@ -1,7 +1,7 @@
 # Mandag - Projektarbejde
 ## Referat:
 * Brainstorm om idéer
-1. Never E-lone
+1. Never AlonE
 2. Prison Break
 3. Rustur
 4. Survival game
@@ -42,6 +42,8 @@
 
 ## Dagsorden: 
 * "Where are we now?"
+* Gennemgang af e-tiviteter (E4+E5)
+* Metoder?
 * Ideer til projekt
 * Hvad skal der ske til næste gang 
 * Hvordan skal vi lave vores poster til poster sessionen?
