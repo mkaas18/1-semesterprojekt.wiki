@@ -16,7 +16,7 @@
 
 
 # Tirsdag - Vejledermøde
-## Sted: Ø31-508-3
+## Sted: Ø32-603-2
 ## Tidspunkt: 12:30
 ## Forberedelse: E-aktivitet 4 og E-aktivitet 5.
 ## Referat:
@@ -45,7 +45,18 @@
 * Gennemgang af e-tiviteter (E4+E5)
 * Metoder?
 * Ideer til projekt
-* Hvordan skal vi lave vores poster til poster sessionen?
 * Hvad skal der ske til næste gang 
+* Hvordan skal vi lave vores poster til poster sessionen?
 ## Tilstede: Alle
 ## Referat:
+* Vi får snakket om hvor vi er nu
+1. Prisonbreak titel
+2. Metoder
+3. Evt. problemformulering
+* E-aktivitet 4+5
+1. Vi får primært snakket om aktivitet 5
+* Vi skal finde en problemstilling til vores problemformulering, så vi ikke har vores løsning i problemformuleringen
+* Poster session
+1. Posteren skal præsentere vores projekt. Vinduet til vores problemanalyse.
+2. Vi skal ind på alt vores indhold. Metoder, tidsplan, indhold, særlige interesser(udvalgte punkter).
+3. Hvordan man udforsker World of Zuul.
