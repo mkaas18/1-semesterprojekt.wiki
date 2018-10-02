@@ -45,7 +45,7 @@
 * Gennemgang af e-tiviteter (E4+E5)
 * Metoder?
 * Ideer til projekt
-* Hvad skal der ske til næste gang 
 * Hvordan skal vi lave vores poster til poster sessionen?
+* Hvad skal der ske til næste gang 
 ## Tilstede: Alle
 ## Referat:
