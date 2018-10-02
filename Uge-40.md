@@ -21,20 +21,29 @@
 ## Forberedelse: E-aktivitet 4 og E-aktivitet 5.
 ## Referat:
 * Til at starte med snakker vi om opgave 6, 7 og 8
-1. Vi er ikke helt sikre om hvad metoder er, og hvordan vi skal benytte det
+1. Vi er ikke helt sikre om hvad metoder er, og hvordan vi skal benytte dem
 2. Vi har oprettet en Kanban board på GitHub, som vi agter at bruge igennem hele processen
-3. Vi brainstormer idéer omkring projektet, og om hvordan og hvad vi kan opnå det bedste resultat
+3. Vi bruger brainstorming, frihåndstegning, logbog(i form af referat)
 * Vi diskuterer om vores kort er for stort
 1. Enighed om at kortet skal ændres lidt
 2. Der bliver tegnet flere versioner
 3. Enighed om at det skal være simpelt, men at der gerne må være lidt adventure over det
 4. Diskussion om hvilke rum der skal være på kortet
+5. Skal der være et stat system(street cred, stamina, agility)
+6. Skal der være flere levels
+
+* Vi har snakket om kageordning
+1. Vi blev ikke enige
+
+* Der bliver diskuteret problemformulering
+1. Hvordan kan man udvikle en java applikation, som udspiller et prison break?
 
 
 
-Dagsorden: 
+## Dagsorden: 
 * "Where are we now"
 * Ideer til projekt
 * Hvad skal der ske til næste gang 
-Tilstede: Alle 
-Referat: Magnus
+* Hvordan skal vi lave vores poster til poster sessionen?
+## Tilstede: Alle
+## Referat:
