@@ -60,3 +60,13 @@
 1. Posteren skal præsentere vores projekt. Vinduet til vores problemanalyse.
 2. Vi skal ind på alt vores indhold. Metoder, tidsplan, indhold, særlige interesser(udvalgte punkter).
 3. Hvordan man udforsker World of Zuul.
+* Vi snakker om projektet
+1. Vores kort bliver forklaret, og idéen bag det
+2. Peder nævner at vi kan bruge et rigtigt fængsel/evt. idéer fra den rigtige verdens fængsler for at få spillet til at virke som "dagligdag" i fængslet
+3. Udforske applikationer ang. læring
+* Næste gang
+1. Vi skal have vores problemformulering færdig ASAP!
+2. Midtvejsevaluering skal klares
+3. Poster session
+4. Projektgrundlag
+5. Næste vejledermøde er uge 43
