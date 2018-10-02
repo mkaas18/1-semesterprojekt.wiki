@@ -38,6 +38,7 @@ opdele arbejdet i planlægning, udførelse og kontrollering
 * Fredag d. 7. december skal det grove arbejde med rapport og kode være færdig, herefter rettes.
 * Vi skal være klar til at aflevere koden fredag d. 14. december
 * Efterårsferien (uge 42) er til ferie, eller egne hængepartier.
+* Det forventes at der mødes op til de timer, der er nok til at man er med på stoffet.
 * Weekendarbejde er op til den enkelte, så længe at han har lavet det han skal lave til den aftalte dato.
 * Rapportens forventes at ligge til et 7 til 10-tal.
 * Forventet arbejdsbyrde pr. uge : 10-12 timer.
