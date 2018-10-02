@@ -22,7 +22,7 @@
 ## Referat:
 * Til at starte med snakker vi om opgave 6, 7 og 8
 1. Vi er ikke helt sikre om hvad metoder er, og hvordan vi skal benytte dem
-2. Vi har oprettet en Kanban board på GitHub, som vi agter at bruge igennem hele processen
+2. Vi har oprettet en Kanban board på GitHub, som vi agter at afprøve
 3. Vi bruger brainstorming, frihåndstegning, logbog(i form af referat)
 * Vi diskuterer om vores kort er for stort
 1. Enighed om at kortet skal ændres lidt
