@@ -65,9 +65,9 @@
 2. Peder nævner at vi kan bruge et rigtigt fængsel/evt. en historie, eller flere historier, fra den rigtige verden for at give spillet en læringsfunktion
 3. Udforske applikationer ang. læring
 4. Idé: Unge folkeskole elever mangler kendskab til fængselsmiljøet
-* Næste gang
-1. Vi skal have vores problemformulering færdig ASAP!
+* Næste gang - Torsdag d. 2/10/2018
+1. Vi skal have vores projektgrundlag færdig ASAP!
 2. Midtvejsevaluering skal klares
-3. Poster session
-4. Projektgrundlag
-5. Næste vejledermøde er uge 43
+3. Find 5 facts hver om fængsler/indsatte/folk der er flygtet
+4. Evt. uddyb vores problemformulering.
+* Næste vejledermøde er uge 43
