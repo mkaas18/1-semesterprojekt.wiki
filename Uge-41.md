@@ -5,7 +5,7 @@
 * Dagsorden:
 1. Poster
 2. Midtvejsseminar
-*Tilstede: Alle
+* Tilstede: Alle
 * Referat:
 1. Færdiggørelse af poster
 2. Diskussion af midtvejsseminar, hvad var godt, hvad kunne gøres bedre og evt. nogle gode idéer
