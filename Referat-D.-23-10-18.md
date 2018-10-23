@@ -7,6 +7,15 @@ Where are we now?
 
 Feedback på vores problemgrundlag.
 
+Gør antagelser, svar på dem. 
+Antage at der kan laves et spil der kan give børn et bedre læringsudbytte. Og lave et spil til det.
+Problemformulering skal ikke være pædagoisk undersøgende. 
+Krav design og implementering i forhold til metode. Dette skal underbygges i metodedelen 
+Korrektur skal lavet i forhold til formuleringer vi har for mange værdiladede ord og følelsesbeskrivende tekst.
+Slet "alermerende"
+
+
 E-tivitet 7
 
-Hvad skal vi nå til næste gang? Hvem laver hvad?
+Hvad skal vi nå til næste gang? Hvem laver hvad?¨
+Der skal lavet en disposition i programudviklingen.
