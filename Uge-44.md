@@ -6,7 +6,7 @@ Forberedelse: kigget på World Of Zuul
 Dagsorden:
 1. Where are we now?
 2. Lave en slagsplan for vores projekt 
- - Finde ud af hvem laver hvad
+         - Finde ud af hvem laver hvad
 3. Der er ikke noget vejledermøde
 
 Tilstede:
@@ -22,4 +22,4 @@ Til næste gang(Fredag)
 
  
 Referat:
-Vi startede med at kigge efter World of Zuul koden, og derefter tog vi inspiration derfra, hvad vi egentlig skulle lave med vores projekt. Vi gik i gang med at arbejde på en  plan for vores projekt. Vi lavede et dokument med alle idéerne vi kom op med der kunne bruges til projektet. Efter det gennemgik vi github hvordan man lavede branches push/pull og master.   Vi fik også alle sat det op og er nu klar Github.  
+Vi startede med at kigge efter World of Zuul koden, og derefter tog vi inspiration derfra, hvad vi egentlig skulle lave med vores projekt. Vi gik i gang med at arbejde på en  plan for vores projekt. Vi lavede et dokument med alle idéerne vi kom op med der kunne bruges til projektet.( https://docs.google.com/document/d/12GOXI7TOonhh_ByJWFDoUgt7U_1v-cRrYlyXMMoS3U4/edit?ts=5bd83283#heading=h.4rn9sr4i9nmo )  Efter det gennemgik vi github hvordan man lavede branches push/pull og master.   Vi fik også alle sat det op og er nu klar Github.  
