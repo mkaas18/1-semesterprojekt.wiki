@@ -42,9 +42,9 @@ Dagsorden på Vejledermøde på tirsdag næste uge:
 7. Hvad skal vi nå til d. 16?
 
 ### Referat for 6/11: 
--Where are we now? Vi har brugt tiden på at lave et produkt. Opdeling af spil. Og nu samlet spillet. Vi har lavet et produkt der fungerer.
--Vi gennemgik vores kode. Evt. idé til class map, så vi kan få sat spillet ind i nogle klasser som giver mening.
--E-tivitet 8: Vi har ikke fået lavet blogindlæg til tiden, men vi fik snakket meget om teksten. Den omhandler projektfaser, samt hvordan man laver en projektrapport. Gennemgang og snak af teksten.
--Vi har talt om projektrapporten.
--Til fredag d. 9 skal vi 
--Til tirsdag d. 13 skal vi præsentere vores kode samt noget af rapporten.
+1. Where are we now? Vi har brugt tiden på at lave et produkt. Opdeling af spil. Og nu samlet spillet. Vi har lavet et produkt der fungerer.
+2. Vi gennemgik vores kode. Evt. idé til class map, så vi kan få sat spillet ind i nogle klasser som giver mening.
+3. E-tivitet 8: Vi har ikke fået lavet blogindlæg til tiden, men vi fik snakket meget om teksten. Den omhandler projektfaser, samt hvordan man laver en projektrapport. Gennemgang og snak af teksten.
+4. Vi har talt om projektrapporten.
+5. Til fredag d. 9 skal vi 
+6. Til tirsdag d. 13 skal vi præsentere vores kode samt noget af rapporten.
