@@ -46,5 +46,5 @@ Dagsorden på Vejledermøde på tirsdag næste uge:
 2. Vi gennemgik vores kode. Evt. idé til class map, så vi kan få sat spillet ind i nogle klasser som giver mening.
 3. E-tivitet 8: Vi har ikke fået lavet blogindlæg til tiden, men vi fik snakket meget om teksten. Den omhandler projektfaser, samt hvordan man laver en projektrapport. Gennemgang og snak af teksten.
 4. Vi har talt om projektrapporten.
-5. Til fredag d. 9 skal vi 
+5. Til fredag d. 9 skal vi revidere E8, så den passer til vores problemformulering. Gamification skal vi snakke om og have kigget på til fredag.
 6. Til tirsdag d. 13 skal vi præsentere vores kode samt noget af rapporten.
