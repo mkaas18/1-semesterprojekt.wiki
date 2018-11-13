@@ -1,0 +1,5 @@
+https://docs.google.com/document/d/11QIprjNxaoTmHsL1IevKyg-4kz4YBUBOeyamVn3psrk/edit?fbclid=IwAR2pYK8OSl-mQwqeBsdlGbqWFbYnT8tkeDnbSZEg5pW4H2mVeHrlMl2QtQY
+
+
+PowerPoint:
+https://docs.google.com/presentation/d/1dCDutncwPgftTn_xTFxOEnOXCSiHk9kPh79WHfTnUKo/edit?fbclid=IwAR2vcZcz39cR-Vxy3GNXCSCi371rPYs4q1aXqvsvQ5tp2PN9sLNMbmDoP0c#slide=id.g47eccd0eb3_7_19
