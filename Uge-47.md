@@ -9,62 +9,63 @@ Dagsorden:
 4.	Kigge på Frederik’s prototype af GUI
 5.	Plan
 Tilstede: 
-•	Frederik
-•	Mikkel
-•	Karl
-•	Peder
+-	Frederik
+-	Mikkel
+-	Karl
+-	Peder
 ;Magnus og Qadar ligger syge hjemme
+
 Referat:
 1.	Feedback fra Lone
-•	Neutralt sprog
-•	Enig med det meste og vil implementere tingene
-•	Vil gerne tilføje Gamification når vi har påbegyndt vores 2. iteration
-•	Vi vil arbejde på projektrapporten løbende
+-	Neutralt sprog
+-	Enig med det meste og vil implementere tingene
+-	Vil gerne tilføje Gamification når vi har påbegyndt vores 2. iteration
+-	Vi vil arbejde på projektrapporten løbende
 2.	Samarbejdsaftalen
-•	Vi skal møde til den aftalte tid 
+-	Vi skal møde til den aftalte tid 
 Hvad er gået godt i gruppen
-•	Produktet er godt
-•	Hvad kan gøres anderledes
-o	Mere fokus på at køre processen mere streamlined
-	´Du laver det her, du laver det her etc. etc.
-o	 Bedre
-	brugt mere tid til møderne
-o	Hvad er dårligt gruppearbejde
-	At vi ”sjældent” er alle her
-•	Alle er ikke up to speed
+-	Produktet er godt
+-	Hvad kan gøres anderledes
+-	Mere fokus på at køre processen mere streamlined
+-	´Du laver det her, du laver det her etc. etc.
+-	 Bedre
+-	brugt mere tid til møderne
+-	Hvad er dårligt gruppearbejde
+-	At vi ”sjældent” er alle her
+-	Alle er ikke up to speed
 
 
 3.	Problemformulering og Afgrænsninger
-•	Tager det op til Lone’s vejlednings møde på tirsdag i næste uge. 
+-	Tager det op til Lone’s vejlednings møde på tirsdag i næste uge. 
 Prototype af GUI
-a.	Kigger på Frederik’s prototype på mappen
-ii.	slettet parser klassen
-iii.	commandWord klassen
-b.	Monsteret skal have et trajectory efter playeren da du kommer ind i et rum 
-c.	Talte om krav til 2. Iteration
+-	Kigger på Frederik’s prototype på mappen
+-	slettet parser klassen
+-	commandWord klassen
+-	Monsteret skal have et trajectory efter playeren da du kommer ind i et rum 
+-	Talte om krav til 2. Iteration
 
 
 Plan
-•	Vi skal være fuldstændig færdige med det vi har lavet før vi går videre til det næste 
-o	Således der ikke opstår bugs
-•	Lave de ting vi er ikke kommet til
-o	Inkorporere stats
-o	Lave en boss
-o	skal lave om til returne strings 
-o	Consumables
-•	Seeding
-•	Savegame
-•	Highscore
-o	Udregnet af monsterkilled*Total Stats of player
-•	Interface
-o	Adde killer count
-o	Mathbook; ”tips”
-o	Inventory
-	Consumables
+-	Vi skal være fuldstændig færdige med det vi har lavet før vi går videre til det næste 
+-	Således der ikke opstår bugs
+-	Lave de ting vi er ikke kommet til
+-	Inkorporere stats
+-	Lave en boss
+-	skal lave om til returne strings 
+-	Consumables
+-	Seeding
+-	Savegame
+-	Highscore
+-	Udregnet af monsterkilled*Total Stats of player
+-	Interface
+-	Adde killer count
+-	Mathbook; ”tips”
+-	Inventory
+-	Consumables
 
 Til næste gang: 
 Spørge Lone om vi skal sætte koden der er “redundant” altså fra første iteration der ikke kan bruges mere 
-•	skal sættes i kommentar eller slettes.
-•	Karl og Qadar skal lave statsene brugbare
-•	Frederik skal fikse små ting
-•	De andre ting bliver updateret på facebook efter de ovenstående er færdige
+-	skal sættes i kommentar eller slettes.
+-	Karl og Qadar skal lave statsene brugbare
+-	Frederik skal fikse små ting
+-	De andre ting bliver updateret på facebook efter de ovenstående er færdige
