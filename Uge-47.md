@@ -13,7 +13,9 @@ Tilstede:
 -	Mikkel
 -	Karl
 -	Peder
-;Magnus og Qadar ligger syge hjemme
+
+
+Magnus og Qadar ligger syge hjemme
 
 Referat:
 1.	Feedback fra Lone
