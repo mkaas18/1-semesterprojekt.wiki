@@ -1,5 +1,5 @@
 Sted:	Bygning 44 I et af projektområderne
-Tidspunkt: 10:00 -
+Tidspunkt: 10:00 - 13:00
 Forberedelse: Forberede til dagsordenen
 Dagsorden: 
 
