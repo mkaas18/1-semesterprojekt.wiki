@@ -23,7 +23,7 @@ Magnus og Qadar ligger syge hjemme
 5.	Plan
 
 
-Referat:
+**Referat:**
 1.	Feedback fra Lone
 -	Neutralt sprog
 -	Enig med det meste og vil implementere tingene
@@ -31,23 +31,26 @@ Referat:
 -	Vi vil arbejde på projektrapporten løbende
 2.	Samarbejdsaftalen
 -	Vi skal møde til den aftalte tid 
+
 Hvad er gået godt i gruppen
+
 -	Produktet er godt
 
--	Hvad kan gøres anderledes
+Hvad kan gøres anderledes
+
 -	Mere fokus på at køre processen mere streamlined
--	´Du laver det her, du laver det her etc. etc.
--	 Bedre
+-	Du laver det her, du laver det her etc. etc.
 -	brugt mere tid til møderne
--	Hvad er dårligt gruppearbejde
--	At vi ”sjældent” er alle her
--	Alle er ikke up to speed
+
+Hvad er dårligt i vores gruppearbejde
+-	At vi ”sjældent” er alle her og det gør at alle ikke er helt up to speed
 
 
 3.	Problemformulering og Afgrænsninger
 -	Tager det op til Lone’s vejlednings møde på tirsdag i næste uge. 
-Prototype af GUI
--	Kigger på Frederik’s prototype på mappen
+
+4. Frederik's prototype på GUI
+
 -	slettet parser klassen
 -	commandWord klassen
 -	Monsteret skal have et trajectory efter playeren da du kommer ind i et rum 
@@ -73,6 +76,7 @@ Plan
 -	Consumables
 
 Til næste gang: 
+
 Spørge Lone om vi skal sætte koden der er “redundant” altså fra første iteration der ikke kan bruges mere 
 -	skal sættes i kommentar eller slettes.
 -	Karl og Qadar skal lave statsene brugbare
