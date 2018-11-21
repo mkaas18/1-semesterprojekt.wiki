@@ -1,14 +1,11 @@
-Sted:	Bygning 44 I et af projektområderne
-Tidspunkt: 10:00 - 13:00
-Forberedelse: Forberede til dagsordenen
-Dagsorden: 
+**Sted:**	Bygning 44 I et af projektgruppeområderne
 
-1.	Feedback fra Lone --- Klokken 10:30 var det ikke kommet endnu så vi sprang det over 
-2.	Samarbejdsaftalen
-3.	Problemformulering og afgrænsninger
-4.	Kigge på Frederik’s prototype af GUI
-5.	Plan
-Tilstede: 
+**Tidspunkt:** 10:00 - 13:00
+
+
+**Forberedelse:** Forberede til dagsordenen
+
+**Tilstede:**
 -	Frederik
 -	Mikkel
 -	Karl
@@ -16,6 +13,15 @@ Tilstede:
 
 
 Magnus og Qadar ligger syge hjemme
+
+**Dagsorden:** 
+
+1.	Feedback fra Lone --- Klokken 10:30 var det ikke kommet endnu så vi sprang det over ; Da det ankom begyndte vi at tale om feedbacken 
+2.	Samarbejdsaftalen
+3.	Problemformulering og afgrænsninger
+4.	Kigge på Frederik’s prototype af GUI
+5.	Plan
+
 
 Referat:
 1.	Feedback fra Lone
@@ -27,6 +33,7 @@ Referat:
 -	Vi skal møde til den aftalte tid 
 Hvad er gået godt i gruppen
 -	Produktet er godt
+
 -	Hvad kan gøres anderledes
 -	Mere fokus på at køre processen mere streamlined
 -	´Du laver det her, du laver det her etc. etc.
