@@ -82,3 +82,23 @@ Spørge Lone om vi skal sætte koden der er “redundant” altså fra første i
 -	Karl og Qadar skal lave statsene brugbare
 -	Frederik skal fikse små ting
 -	De andre ting bliver updateret på facebook efter de ovenstående er færdige
+
+**Vejledermøde Dagsorden**
+
+lokale:  Ø27-507-2
+ 
+Dagsorden
+
+1. Where are we now
+
+2. Problemformuleringen ; Tale om afgrænsninger
+
+3. Ændringer i gruppen /  projektet som er diskuteret fra sidste møde
+
+4. Vores "plan" 
+
+a) Hvad vi prioriterer
+
+b)Hvordan vi håndterer delegering af opgaver 
+
+5. Where do we go from here 
