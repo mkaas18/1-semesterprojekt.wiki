@@ -97,8 +97,8 @@ Dagsorden
 
 4. Vores "plan" 
 
-a) Hvad vi prioriterer
+      a) Hvad vi prioriterer
 
-b)Hvordan vi håndterer delegering af opgaver 
+      b)Hvordan vi håndterer delegering af opgaver 
 
 5. Where do we go from here 
