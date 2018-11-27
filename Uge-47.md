@@ -102,3 +102,13 @@ Dagsorden
       b)Hvordan vi håndterer delegering af opgaver 
 
 5. Where do we go from here 
+
+Referat tirsdag d. 27/11
+-Vi gennemgår dagsordenen
+-Hvordan får vi alle sammen mulighed for at arbejde lige meget på produktet, og hvordan fordeler vi det
+-Vi skal sætte system i vores udvikling, så der ikke er nogle der mister noget.
+-Problemformulering opdateret: Kan vi lave et læringsspil ud fra det udleverede World of Zuul, som inkorporerer gamification til at udvikle et problem/spil hvis fokus er på at hæve niveauet i matematik i folkeskolen fra 3. til 5. klasse?
+     -evt. ændres til "hvis fokus er at kunne bruges til at hæve"
+-Hvilke mål, og hvilken plan er det vi skal fokusere på, hvilke mål skal vi ændre og fokusere på
+-Vi skal have sat vores plan op på en måde så alle kan se det hele og få sat det sammen. Evt. kanban board/trello board
+-Kode har vi sidste feedback på d. 4, derefter er Lone på ferie i en uge. Og har så vejledning med os d. 18 til rapport.
