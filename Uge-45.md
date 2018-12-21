@@ -6,7 +6,9 @@ Dagsorden:
 1. Gennemgang af de kendte bugs
 2. Prøve at fikse det 
 3. Tale om where do we go from here
+
 Tilstede: Alle
+
 Referat:
 Vi har fikset nogle bugs, der opstod i koden. Disse bugs var: 
 
