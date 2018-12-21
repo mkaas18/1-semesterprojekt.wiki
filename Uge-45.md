@@ -1,4 +1,4 @@
-#Tirsdag - Projektarbejde
+#Fredag- Projektarbejde
 
 Sted: Ø27-507-2
 
