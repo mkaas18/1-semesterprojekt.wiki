@@ -1,7 +1,11 @@
 #Tirsdag - Projektarbejde
+
 Sted: Ø27-507-2
+
 Tidspunkt: 10:00
+
 Forberedelse: Kigge på bugs som vi har i koden
+
 Dagsorden:
 1. Gennemgang af de kendte bugs
 2. Prøve at fikse det 
